@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mi Blog Minimalista</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- ENCABEZADO -->
+  <header>
+    <h1>Mi Blog</h1>
+
+    <nav>
+      <ul>
+        <li><a href="#">Inicio</a></li>
+        <li><a href="#">Artículos</a></li>
+        <li><a href="#">Categorías</a></li>
+        <li><a href="#">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- CONTENIDO -->
+  <div class="container">
+
+    <!-- ARTÍCULOS -->
+    <main class="articles">
+
+      <article class="card">
+        <img src="https://picsum.photos/400/250?random=1" alt="Artículo">
+
+        <div class="card-content">
+          <h2>Diseño Minimalista</h2>
+
+          <p>
+            Aprende cómo crear diseños modernos y limpios para páginas web.
+          </p>
+
+          <span class="date">12 Mayo 2026</span>
+        </div>
+      </article>
+
+      <article class="card">
+        <img src="https://picsum.photos/400/250?random=2" alt="Artículo">
+
+        <div class="card-content">
+          <h2>HTML y CSS Fácil</h2>
+
+          <p>
+            Crea sitios web profesionales usando HTML y CSS desde cero.
+          </p>
+
+          <span class="date">10 Mayo 2026</span>
+        </div>
+      </article>
+
+      <article class="card">
+        <img src="https://picsum.photos/400/250?random=3" alt="Artículo">
+
+        <div class="card-content">
+          <h2>Diseño Responsivo</h2>
+
+          <p>
+            Haz que tu página funcione perfectamente en móviles y tablets.
+          </p>
+
+          <span class="date">08 Mayo 2026</span>
+        </div>
+      </article>
+
+    </main>
+
+    <!-- SIDEBAR -->
+    <aside>
+
+      <section>
+        <h3>Acerca de mí</h3>
+
+        <p>
+          Soy creador de contenido y apasionado por el diseño web moderno.
+        </p>
+      </section>
+
+      <section>
+        <h3>Categorías</h3>
+
+        <ul>
+          <li><a href="#">Diseño Web</a></li>
+          <li><a href="#">Frontend</a></li>
+          <li><a href="#">HTML & CSS</a></li>
+          <li><a href="#">Responsive</a></li>
+        </ul>
+      </section>
+
+    </aside>
+
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2026 Mi Blog - Todos los derechos reservados.</p>
+  </footer>
+
+</body>
+</html>
